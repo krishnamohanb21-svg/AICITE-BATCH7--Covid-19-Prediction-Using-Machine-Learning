@@ -7,9 +7,9 @@ testing resources are limited, there is a need for an intelligent system that ca
 infection based on symptoms, medical history, and exposure factors.
 This project aims to develop a Machine Learning model that predicts whether a person is COVID-19 positive or negative using the
 following input features:
-Symptoms:
+# Symptoms:
 Breathing Problem, Fever, Dry Cough, Sore Throat, Running Nose, Headache, Fatigue, Gastrointestinal Issues
-Pre-existing Medical Conditions:
+# Pre-existing Medical Conditions:
 Asthma, Chronic Lung Disease, Heart Disease, Diabetes, Hypertension
 Exposure & Travel History:
 Abroad Travel, Contact with COVID Patient, Attended Large Gathering, Visited Public Exposed Places, Family Working in Public
@@ -41,21 +41,21 @@ Fatigue
 Gastrointestinal
 
 # Pre-existing Medical Conditions
-Asthma
-Chronic Lung Disease
-Heart Disease
-Diabetes
-Hypertension
-Exposure & Travel History
-Abroad Travel
-Contact with COVID Patient
-Attended Large Gathering
-Visited Public Exposed Places
-Family Working in Public Exposed Places
-Preventive Measures
-Wearing Masks
-Sanitization from Market
-Target
+1) Asthma
+2) Chronic Lung Disease
+3) Heart Disease
+4) Diabetes
+5) Hypertension
+6) Exposure & Travel History
+7) Abroad Travel
+8) Contact with COVID Patient
+9) Attended Large Gathering
+10) Visited Public Exposed Places
+11) Family Working in Public Exposed Places
+12) Preventive Measures
+13) Wearing Masks
+14) Sanitization from Market
+15) Target
 COVID-19 (Positive / Negative)
 
 # 2) Data Preprocessing
@@ -105,14 +105,14 @@ The model provides:
 3) Assistance in early risk identification
 
 # Software Approach
-HARDWARE REQUIREMENTS :
-The hardware requirements for running this website and model  are:
+# HARDWARE REQUIREMENTS :
+# The hardware requirements for running this website and model  are:
 RAM – 8.00 GB
 Operating System – Windows 11 
 Processor – Intel(R) Core(TM) i3-1115g4
 Processor speed – 3.00 GHz
-SOFTWARE REQUIREMENTS: 
-The programming language used to develop this application is Python and the IDE used is Jupyter Notebook. Front end is made using HTML and is integrated with  flask.
+# SOFTWARE REQUIREMENTS: 
+# The programming language used to develop this application is Python and the IDE used is Jupyter Notebook. Front end is made using HTML and is integrated with  flask.
 Programming Language – Python
 Python IDE – Jupyter Notebook
 Python Libraries: Flask
